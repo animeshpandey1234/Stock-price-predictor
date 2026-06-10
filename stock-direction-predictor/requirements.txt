@@ -1,0 +1,19 @@
+# ---------------------------------------------------------------------------
+# requirements.txt
+# ---------------------------------------------------------------------------
+# These are the only libraries this project needs. Install them all at once with:
+#
+#     pip install -r requirements.txt
+#
+# We pin a MINIMUM version (>=) rather than an exact version so you get recent,
+# compatible releases without being locked to one specific build. For a beginner
+# project that is the right trade-off between reproducibility and convenience.
+# ---------------------------------------------------------------------------
+
+yfinance>=0.2.40      # download historical NSE stock data from Yahoo Finance
+pandas>=2.0.0         # tables / DataFrames — the workhorse of data wrangling
+numpy>=1.24.0         # fast numerical arrays (pandas is built on top of it)
+scikit-learn>=1.3.0   # Logistic Regression, StandardScaler, metrics
+matplotlib>=3.7.0     # the base plotting library
+seaborn>=0.12.0       # prettier statistical plots built on matplotlib
+jupyter>=1.0.0        # run the .ipynb notebooks
